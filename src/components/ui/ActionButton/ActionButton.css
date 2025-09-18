@@ -1,0 +1,231 @@
+/* ActionButton Component Styles */
+
+.action-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  cursor: pointer;
+  transition: var(--transition-base);
+  user-select: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.action-btn:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px var(--color-primary-100);
+}
+
+.action-btn:disabled,
+.action-btn--disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+/* Button Sizes */
+.action-btn--sm {
+  width: 28px;
+  height: 28px;
+}
+
+.action-btn--base {
+  width: 32px;
+  height: 32px;
+}
+
+.action-btn--lg {
+  width: 40px;
+  height: 40px;
+}
+
+/* Icon Styles */
+.action-btn__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-size-sm);
+  line-height: 1;
+}
+
+.action-btn--sm .action-btn__icon {
+  font-size: var(--font-size-xs);
+}
+
+.action-btn--lg .action-btn__icon {
+  font-size: var(--font-size-base);
+}
+
+/* Default Variant */
+.action-btn--default {
+  color: var(--color-text-secondary);
+  border-color: var(--color-border);
+}
+
+.action-btn--default:hover:not(:disabled) {
+  background: var(--color-gray-100);
+  border-color: var(--color-border-dark);
+  color: var(--color-text-primary);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Primary Variant */
+.action-btn--primary {
+  color: var(--color-primary);
+  border-color: var(--color-primary-200);
+  background: var(--color-primary-50);
+}
+
+.action-btn--primary:hover:not(:disabled) {
+  background: var(--color-primary-100);
+  border-color: var(--color-primary);
+  color: var(--color-primary-dark);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Edit Variant */
+.action-btn--edit {
+  color: var(--color-info);
+  border-color: var(--color-info-border);
+  background: var(--color-info-bg);
+}
+
+.action-btn--edit:hover:not(:disabled) {
+  background: var(--color-info);
+  border-color: var(--color-info-dark);
+  color: var(--color-text-inverse);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Delete Variant */
+.action-btn--delete {
+  color: var(--color-error);
+  border-color: var(--color-error-border);
+  background: var(--color-error-bg);
+}
+
+.action-btn--delete:hover:not(:disabled) {
+  background: var(--color-error);
+  border-color: var(--color-error-dark);
+  color: var(--color-text-inverse);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+/* View Variant */
+.action-btn--view {
+  color: var(--color-success);
+  border-color: var(--color-success-border);
+  background: var(--color-success-bg);
+}
+
+.action-btn--view:hover:not(:disabled) {
+  background: var(--color-success);
+  border-color: var(--color-success-dark);
+  color: var(--color-text-inverse);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Success Variant */
+.action-btn--success {
+  color: var(--color-success);
+  border-color: var(--color-success-border);
+  background: var(--color-success-bg);
+}
+
+.action-btn--success:hover:not(:disabled) {
+  background: var(--color-success);
+  border-color: var(--color-success-dark);
+  color: var(--color-text-inverse);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Warning Variant */
+.action-btn--warning {
+  color: var(--color-warning);
+  border-color: var(--color-warning-border);
+  background: var(--color-warning-bg);
+}
+
+.action-btn--warning:hover:not(:disabled) {
+  background: var(--color-warning);
+  border-color: var(--color-warning-dark);
+  color: var(--color-text-inverse);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Info Variant */
+.action-btn--info {
+  color: var(--color-info);
+  border-color: var(--color-info-border);
+  background: var(--color-info-bg);
+}
+
+.action-btn--info:hover:not(:disabled) {
+  background: var(--color-info);
+  border-color: var(--color-info-dark);
+  color: var(--color-text-inverse);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+/* Active states */
+.action-btn:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* Focus states for different variants */
+.action-btn--edit:focus {
+  box-shadow: 0 0 0 3px var(--color-info-border);
+}
+
+.action-btn--delete:focus {
+  box-shadow: 0 0 0 3px var(--color-error-border);
+}
+
+.action-btn--view:focus {
+  box-shadow: 0 0 0 3px var(--color-success-border);
+}
+
+.action-btn--success:focus {
+  box-shadow: 0 0 0 3px var(--color-success-border);
+}
+
+.action-btn--warning:focus {
+  box-shadow: 0 0 0 3px var(--color-warning-border);
+}
+
+.action-btn--info:focus {
+  box-shadow: 0 0 0 3px var(--color-info-border);
+}
+
+/* Mobile adjustments */
+@media (max-width: 640px) {
+  .action-btn--base {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .action-btn--lg {
+    width: 44px;
+    height: 44px;
+  }
+  
+  .action-btn__icon {
+    font-size: var(--font-size-base);
+  }
+  
+  .action-btn--sm .action-btn__icon {
+    font-size: var(--font-size-sm);
+  }
+}
