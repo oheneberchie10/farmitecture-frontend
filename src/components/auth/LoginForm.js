@@ -88,8 +88,8 @@ const LoginForm = () => {
         <div className="login-footer">
           <div className="demo-credentials">
             <h4>Demo Credentials:</h4>
-            <p><strong>Username:</strong> admin</p>
-            <p><strong>Password:</strong> farmitecture123</p>
+            <p><strong>Username:</strong> admin@farmitecture.com</p>
+            <p><strong>Password:</strong> FarmitectureSafe2024!</p>
           </div>
         </div>
       </div>

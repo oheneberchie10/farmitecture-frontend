@@ -375,15 +375,14 @@ const MaterialsList = ({ onAddMaterial, onEditMaterial }) => {
                           disabled={stock <= 0}
                           title="Remove 1"
                         >
-                          -1
+                          -
                         </button>
-                        <span className="current-stock">{stock}</span>
                         <button
                           className="stock-btn add"
                           onClick={() => handleStockUpdate(material.id, "add", 1)}
                           title="Add 1"
                         >
-                          +1
+                          +
                         </button>
                       </div>
                       <div className="bulk-actions">
@@ -414,20 +413,22 @@ const MaterialsList = ({ onAddMaterial, onEditMaterial }) => {
                       </div>
                     </td>
                     <td className="actions">
-                      <button
-                        className="action-btn edit"
-                        title="Edit Material"
-                        onClick={() => onEditMaterial(material)}
-                      >
-                        Edit
-                      </button>
-                      <button
-                        className="action-btn delete"
-                        title="Delete Material"
-                        onClick={() => handleDeleteMaterial(material)}
-                      >
-                        Delete
-                      </button>
+                      <div className="action-buttons">
+                        <button
+                          className="action-btn edit"
+                          title="Edit Material"
+                          onClick={() => onEditMaterial(material)}
+                        >
+                          Edit
+                        </button>
+                        <button
+                          className="action-btn delete"
+                          title="Delete Material"
+                          onClick={() => handleDeleteMaterial(material)}
+                        >
+                          Delete
+                        </button>
+                      </div>
                     </td>
                   </tr>
                 );
